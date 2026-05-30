@@ -1,0 +1,9 @@
+{
+  "challenge_name": "Blueberry_Regression",
+  "dataset_size": 668,
+  "task_type": "Binary Classification",
+  "best_model": "catboost",
+  "best_score": 0.8341,
+  "runtime": 0.0,
+  "execution_date": "2026-05-30 16:12 UTC"
+}

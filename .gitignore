@@ -1,0 +1,79 @@
+# Python environments and caches
+.venv/
+.venv*/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Project runtime outputs
+Code/Code/*_Workspace/
+*_Workspace/
+**/chroma_srs_db/
+**/log_file.txt
+**/output_*.docx
+**/submission.csv
+**/final_state*.json
+**/retrieval_trace*.json
+
+# Local model/vector/cache artifacts
+.cache/
+cache/
+models/
+*.joblib
+*.pkl
+*.pickle
+*.parquet
+*.feather
+
+# LaTeX build artifacts
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.lof
+*.log
+*.lot
+*.out
+*.run.xml
+*.synctex.gz
+*.toc
+*.xdv
+
+# Keep source PDFs, but ignore generated PDFs in onboarding/report build folders
+ONBOARDING/latex/*.pdf
+
+# Archives and temporary files
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+*.rar
+*.tmp
+*.temp
+
+# OS and editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
